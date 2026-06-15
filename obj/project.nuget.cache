@@ -1,8 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "jEAdUrwbfI0=",
+  "dgSpecHash": "XuA30U3RsUo=",
   "success": true,
   "projectFilePath": "C:\\Users\\yael\\source\\repos\\MiPuntoDeVenta\\MiPuntoDeVenta.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\yael\\.nuget\\packages\\dapper\\2.1.79\\dapper.2.1.79.nupkg.sha512",
+    "C:\\Users\\yael\\.nuget\\packages\\dapper.contrib\\2.0.78\\dapper.contrib.2.0.78.nupkg.sha512"
+  ],
   "logs": []
 }

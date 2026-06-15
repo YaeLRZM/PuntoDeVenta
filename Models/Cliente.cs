@@ -1,0 +1,19 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using Dapper.Contrib.Extensions;
+
+namespace MiPuntoDeVenta.Models
+{
+    [Table("CLIENTES")]
+    internal class Cliente
+    {
+        [Key]
+        public int ID { get; set; }
+        public string NOMBRE { get; set; }  
+        public string TELEFONO { get; set; }
+        public decimal CREDITO { get; set; } = 0;
+    }
+}
